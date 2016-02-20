@@ -24,3 +24,5 @@ This is also very portable, but we have to track contributors.
 * CC-BY-SA, in effect nearly the same as FDL, FDL is preferable as it fits better and is compatible to old content
 
 * Artistic licence. Simutrans sourcecode is under this licence. It is a software licence however, and perhaps not so well suited for documentation. Paksets are not necessarily using the same licence however. There is also no need to have the wiki under the same licence.
+
+* public domain, this appears to be in effect the same as CC0. If that is indeed so, the latter is clearer, and thus preferable.
