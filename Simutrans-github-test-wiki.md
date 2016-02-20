@@ -26,3 +26,6 @@ This is also very portable, but we have to track contributors.
 * Artistic licence. Simutrans sourcecode is under this licence. It is a software licence however, and perhaps not so well suited for documentation. Paksets are not necessarily using the same licence however. There is also no need to have the wiki under the same licence.
 
 * public domain, this appears to be in effect the same as CC0. If that is indeed so, the latter is clearer, and thus preferable.
+
+***
+What speaks very much for a github wiki is the question of ownership. The *simutrans account* already has several owners. These can easily drop out and new ones can be added. We don't have to worry that it gets taken hostage by an owner. Most likely it is also easy to clone it and spread backups.
